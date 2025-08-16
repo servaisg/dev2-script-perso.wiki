@@ -1,3 +1,6 @@
+Lien Démo vidéo : 
+https://youtu.be/LUKck1W7icg
+
 # Automatisation d’un système de gestion d’inventaire
 ## Contexte
 Une entreprise locale vous fournit des fichiers CSV contenant des informations sur ses stocks (nom du produit, quantité, prix unitaire, catégorie, ...). Chaque fichier correspond à une catégorie ou un département. Elle souhaite :
