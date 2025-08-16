@@ -45,3 +45,12 @@ Les opérations en ligne de commande sont instantanées.
 
 La consolidation, la création de rapports et l'exportation CSV se font immédiatement sur demande.
 
+## Rapport sur l’utilisation des outils d’IA
+
+J’ai utilisé ChatGPT et Gemini pour m’aider à coder ce projet.
+Je n’ai effectué que deux commits : le premier provenait de moi, avec toutefois un peu d’assistance de ChatGPT et Gemini ; le second a été entièrement produit par l’IA, à partir de mes instructions : « Améliorez-le et corrigez ces problèmes ».
+
+La solution fournie par ChatGPT s’est révélée beaucoup plus élégante et également plus simple à utiliser.
+L’un des grands avantages de ces outils est la rapidité avec laquelle ils permettent de trouver une solution à un problème. En revanche, il n’est pas toujours facile de communiquer précisément à l’IA ce que l’on souhaite, et il m’est souvent arrivé d’obtenir du code qui ne fonctionne pas du tout.
+
+J'ai même rédigé ce rapport en allemand, puis je l'ai fait corriger et traduire par ChatGPT. Un gain de temps considérable pour moi qui suis germanophone.
